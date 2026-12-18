@@ -5,21 +5,21 @@
 class Upuai < Formula
   desc "Upuai Cloud CLI — deploy your apps with a single command."
   homepage "https://upuai.cloud"
-  version "0.32.0"
+  version "0.33.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/saiph-ti/upuai-cli/releases/download/v0.32.0/upuai_0.32.0_darwin_x86_64.tar.gz"
-      sha256 "158f5e90d3b25f488c63fb3c892368a524c4e248835ff7c1fcb7de7933219a2b"
+      url "https://github.com/saiph-ti/upuai-cli/releases/download/v0.33.0/upuai_0.33.0_darwin_x86_64.tar.gz"
+      sha256 "b78c3c1384718476b4ae92a0378a1b2fe4f006dabf529f7244cac2aa86df27d0"
 
       define_method(:install) do
         bin.install "upuai"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/saiph-ti/upuai-cli/releases/download/v0.32.0/upuai_0.32.0_darwin_arm64.tar.gz"
-      sha256 "550c84e4bd4fb6b29c794e310f584ae06c180c7cdf4e6cd934258da3406c1570"
+      url "https://github.com/saiph-ti/upuai-cli/releases/download/v0.33.0/upuai_0.33.0_darwin_arm64.tar.gz"
+      sha256 "1cef0e580c75f7a46b1eb782b68fdc656386a19e2cbd2cfc4928083ca5fc5688"
 
       define_method(:install) do
         bin.install "upuai"
@@ -29,15 +29,15 @@ class Upuai < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/saiph-ti/upuai-cli/releases/download/v0.32.0/upuai_0.32.0_linux_x86_64.tar.gz"
-      sha256 "0f3d531d8cdf2f3ae3daebdf8d4f0db6b36c82e751e9245a9688ed6d898451cc"
+      url "https://github.com/saiph-ti/upuai-cli/releases/download/v0.33.0/upuai_0.33.0_linux_x86_64.tar.gz"
+      sha256 "d16e5002ba388e8fcd2db10cc08016191bdeb7852c198c5867c25515a5afaedd"
       define_method(:install) do
         bin.install "upuai"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/saiph-ti/upuai-cli/releases/download/v0.32.0/upuai_0.32.0_linux_arm64.tar.gz"
-      sha256 "cfe9aa68b0138ce19d9b4ba396bc9cd87bc05978634fd452599d1f93186c872c"
+      url "https://github.com/saiph-ti/upuai-cli/releases/download/v0.33.0/upuai_0.33.0_linux_arm64.tar.gz"
+      sha256 "de904bb4a808ab1ed3ec0d4b4c68b272ed3faf0a7d673d76e8d3b86c16070289"
       define_method(:install) do
         bin.install "upuai"
       end
